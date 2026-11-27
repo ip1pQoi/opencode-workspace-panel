@@ -1,0 +1,40 @@
+import { Plugin } from "@opencode/plugin/gui"
+
+export const definition = Plugin.define({
+  i18n: {
+    en: {
+      "command.open": "Open project root panel",
+      "command.change": "Change project root",
+      "menu.open": "Project root",
+      "panel.title": "Project root",
+      "panel.current": "Current folder",
+      "panel.path": "New folder (absolute or relative)",
+      "panel.change": "Change folder",
+      "panel.browse": "Browse…",
+      "pill.change": "Type a path…",
+      "pill.browse": "Choose folder…",
+      "prompt.title": "Change project root",
+      "prompt.description": "Enter an absolute path or a path relative to the current folder.",
+      "prompt.placeholder": "D:\\projects\\app",
+      "toast.changed": "Project root changed",
+      "toast.failed": "Could not change project root",
+    },
+    ru: {
+      "command.open": "Открыть панель корневой папки",
+      "command.change": "Изменить корневую папку",
+      "menu.open": "Корневая папка",
+      "panel.title": "Корневая папка",
+      "panel.current": "Текущая папка",
+      "panel.path": "Новая папка (абсолютный или относительный путь)",
+      "panel.change": "Изменить папку",
+      "panel.browse": "Выбрать…",
+      "pill.change": "Ввести путь…",
+      "pill.browse": "Выбрать папку…",
+      "prompt.title": "Изменить корневую папку",
+      "prompt.description": "Введите абсолютный путь или путь относительно текущей папки.",
+      "prompt.placeholder": "D:\\projects\\app",
+      "toast.changed": "Корневая папка изменена",
+      "toast.failed": "Не удалось изменить корневую папку",
+    },
+  },
+})
