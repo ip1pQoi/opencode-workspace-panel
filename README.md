@@ -42,12 +42,6 @@ npm install
 npm run build
 ```
 
-## Важные отличия от DeepSeek Harness
-
-- `ctx.workingDirectory.get/set` заменён на `ctx.session.get().location.directory` и `ctx.session.move()`.
-- Смена директории применяется на границе доставки сообщения (`delivery`), а не мгновенно посреди шага.
-- Прямого аналога `sandboxPolicy.registerWritableRoot` нет: после `move` действуют права и конфигурация нового location.
-- Диалог выбора папки реализован через `main`-часть GUI-плагина (`electron.dialog`), поэтому работает в OpenCode Desktop. В веб-режиме доступен ввод пути.
 
 ## Совместимость
 
